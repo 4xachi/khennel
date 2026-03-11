@@ -20,10 +20,3 @@ Links to easily get in touch with me. Whether you have a question, want to discu
 
 ---
 
-## Reflection
-
-**What challenges did I encounter?**
-One of the biggest challenges I encountered during this mini-project was deciding how to organize the code properly. Initially, I had all the HTML, CSS, and JavaScript in a single file, which made it tedious to scroll through and hard to maintain as the site grew. Once I decided to separate them into distinct files (`index.html`, `style.css`, and `script.js`), ensuring everything linked and loaded correctly—especially my external font and icon resources—required some careful troubleshooting. Making the design fully responsive using CSS Grid and Flexbox also took some trial and error, particularly when trying to get the profile image and text to stack neatly on smaller mobile screens.
-
-**What did I learn from this mini-project?**
-Through building this site, I learned firsthand the essential concept of "separation of concerns" in web development. By pulling the styling and logic out of the HTML document, I realized how much cleaner and more readable the codebase becomes. It also solidified my understanding of DOM manipulation using JavaScript; getting the "Show Fun Fact" button to randomly pull from an array and animate onto the screen was really rewarding. Overall, this project gave me a huge confidence boost in my ability to take a design from concept to a fully structured, responsive, and interactive reality.
